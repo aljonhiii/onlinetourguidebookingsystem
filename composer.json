@@ -1,0 +1,12 @@
+{
+    "name": "lenovo/mysystem",
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\Mysystem\\": "src/"
+        }
+    },
+    "require": {
+        "cboden/ratchet": "^0.4.4",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
